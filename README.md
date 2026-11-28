@@ -5,7 +5,7 @@ This project analyzes customer shopping behavior using Power BI. The dashboard p
 The objective is to understand customer behavior and identify meaningful insights that can support business decision-making.
 
 ## Dashboard Preview
-![Customer Behavior Dashboard](Images/Customer_Behavior_Dashboard.png)
+![Customer Behavior Dashboard](Customer%20Behavior.png)
 ## Tools & Technologies
 - Power BI
 - Microsoft Excel / CSV
